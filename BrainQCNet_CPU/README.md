@@ -55,3 +55,8 @@ This command-line launches the analysis at the group level: it gathers all the r
 When using BrainQCNet, please cite:
 
 *BrainQCNet: A Deep Learning attention-based model for the automated detection of artifacts in brain structural MRI scans.*, Mélanie Garcia, Nico Dosenbach, Clare Kelly;  Imaging Neuroscience 2024; 2 1–16. doi: https://doi.org/10.1162/imag_a_00300
+
+## Licenses
+
+- **Code:** Apache-2.0 (see [LICENSE](LICENSE)). This license applies to the source code in this repository only.
+- **Trained weights:** CC BY-NC 4.0 (https://creativecommons.org/licenses/by-nc/4.0/). The weights are distributed separately from this repository and are not covered by the Apache-2.0 license. They were trained on data from the ABIDE I dataset (https://fcon_1000.projects.nitrc.org/indi/abide/abide_I.html), whose usage agreement allows unrestricted use for non-commercial research purposes. The weights are therefore released for non-commercial use, with attribution. The ABIDE data are not redistributed here.
