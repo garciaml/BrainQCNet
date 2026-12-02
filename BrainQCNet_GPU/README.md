@@ -69,6 +69,5 @@ When using BrainQCNet, please cite:
 ## Licenses
 
 - **Code:** Apache-2.0 (see [LICENSE](LICENSE)). This license applies to the source code in this repository only.
-- **Trained weights:** CC BY-NC 4.0 (https://creativecommons.org/licenses/by-nc/4.0/). The weights are distributed separately from this repository and are not covered by the Apache-2.0 license. They were trained on data from the ABIDE I dataset (https://fcon_1000.projects.nitrc.org/indi/abide/abide_I.html), whose usage agreement allows unrestricted use for non-commercial research purposes. The weights are therefore released for non-commercial use, with attribution. The ABIDE data are not redistributed here.
-
+- **Trained weights:** CC BY-NC-SA 4.0 (https://creativecommons.org/licenses/by-nc-sa/4.0/). The weights are distributed separately from this repository and are not covered by the Apache-2.0 license. They were trained on the ABIDE I dataset (https://fcon_1000.projects.nitrc.org/indi/abide/abide_I.html), which is distributed under CC BY-NC-SA 3.0 and whose usage agreement allows unrestricted use for non-commercial research purposes. The weights are therefore released for non-commercial use, with attribution, and adaptations must be shared under the same license. The ABIDE data are not redistributed here.
 
